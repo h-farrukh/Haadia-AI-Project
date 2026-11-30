@@ -1,18 +1,23 @@
 ﻿*
 !*/
 !.gitignore
-!Scripts/extract_v2.py
-!Scripts/model2.py
-!Scripts/train3.py
-!Scripts/fig2.py
-!Scripts/fig3.py
-!Scripts/fleet_stats.py
-!Graphs/**/*.png
+!README.md
+
+# Include all Python scripts in Scripts/
+!Scripts/**/*.py
+
+# Include all images across the repository
+!**/*.png
+!**/*.jpg
+!**/*.jpeg
+!**/*.svg
+
+# Include processed JSONL logs, excluding backups
 !Processed/**/*.jsonl
 !Scripts/Processed/**/*.jsonl
 Processed/backup/
 Processed/baxkup3/
+
+# Include log and text files
 !**/*.log
 !**/*.txt
-
-!README.md

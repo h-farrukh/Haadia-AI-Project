@@ -1,0 +1,5 @@
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 0, "bs": 64, "epochs": 100, "seconds": 463, "mape": 2.5601613521575928, "rmse": 2.9036760330200195, "maxerr": 29.559555053710938, "mape_low": 5.748077869415283, "n_test": 1816.0}
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 1, "bs": 64, "epochs": 100, "seconds": 375, "mape": 2.718989849090576, "rmse": 3.245049238204956, "maxerr": 37.765174865722656, "mape_low": 6.091576099395752, "n_test": 1816.0}
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 2, "bs": 64, "epochs": 100, "seconds": 355, "mape": 2.537641763687134, "rmse": 2.919027328491211, "maxerr": 27.466129302978516, "mape_low": 5.671247482299805, "n_test": 1816.0}
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 3, "bs": 64, "epochs": 100, "seconds": 359, "mape": 2.5925674438476562, "rmse": 2.9435715675354004, "maxerr": 26.700895309448242, "mape_low": 5.1626129150390625, "n_test": 1816.0}
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 4, "bs": 64, "epochs": 100, "seconds": 400, "mape": 2.810473918914795, "rmse": 3.261455535888672, "maxerr": 35.13221740722656, "mape_low": 5.745880126953125, "n_test": 1816.0}
