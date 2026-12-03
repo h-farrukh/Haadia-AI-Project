@@ -1,23 +1,39 @@
-﻿*
+﻿# Ignore everything
+*
+
+# Allow directories to be traversed
 !*/
+
+# Root files
 !.gitignore
 !README.md
+!*.txt
+!*.json
+!*.log
 
-# Include all Python scripts in Scripts/
+# Scripts directory
+!Scripts/
+Scripts/*
 !Scripts/**/*.py
+!Scripts/**/*.txt
+!Scripts/**/*.json
+!Scripts/**/*.jsonl
+!Scripts/**/*.log
 
-# Include all images across the repository
+# Processed directory
+!Processed/
+Processed/*
+!Processed/**/*.json
+!Processed/**/*.jsonl
+!Processed/**/*.txt
+!Processed/**/*.log
+
+# Images everywhere
 !**/*.png
 !**/*.jpg
 !**/*.jpeg
 !**/*.svg
 
-# Include processed JSONL logs, excluding backups
-!Processed/**/*.jsonl
-!Scripts/Processed/**/*.jsonl
+# Exclude backups
 Processed/backup/
 Processed/baxkup3/
-
-# Include log and text files
-!**/*.log
-!**/*.txt

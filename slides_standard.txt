@@ -1,0 +1,48 @@
+Slide 1. Title slide 
+Slide 2. The method in your own words  
+From here i need stuff
+Slide 3. Reproduction results 
+• The paper's reported value next to your value, for the same metric on the same dataset 
+and split. Give the gap as an absolute difference and as a percentage.• List every way your setup differs from the paper, for example fewer epochs, a subset of 
+the data, a smaller model, different precision etc. 
+• A screenshot of the log from your own run with the date and time visible. 
+A reduced-scale reproduction because of limited compute can be acceptable, as long as you 
+say so clearly and explain how you expect the full-scale number to differ. 
+Slide 4. Mismatches and challenges 
+For each gap or blocker, state four things: what happened, what you think caused it, what you 
+tried and what came of it. Common causes are hyperparameters the paper does not report, a 
+different version of the dataset or different preprocessing, code that was never released or 
+does not run, and compute limits.  
+Writing "it did not work" without a diagnosis will get very few marks. 
+Slide 5. Novelty 
+Present one of the following. 
+• Implemented novelty: what you added with a preliminary result compared against 
+your reproduced baseline. 
+• Proposed novelty: a specific hypothesis, the experiment that will test it, the metric you 
+expect to improve, and the baseline you will compare against. 
+In both cases, name one or two papers from 2024 or later that are closest to your idea and say 
+in one line how yours is different. This is how you show the idea has not already been 
+published. The following do not count as novelty on their own: using a bigger or newer 
+model, tuning hyperparameters further or running the same method on another dataset 
+without explaining what that dataset tests that the original did not. 
+Slide 6. Next Plan 
+Remember, project completion deadline is: 5th Dec 2026 
+Questions after your presentation 
+This part tests whether you understand your own work, so prepare for it as seriously as for the 
+slides. Keep your code open on your laptop during your slot. Expect questions like these: 
+• Which hyperparameter is your result most sensitive to and how do you know? 
+• What did the paper leave out that you had to guess? 
+• Open your code and show me where the loss is computed. 
+• If you removed one component of the method, what would happen to the result and 
+why? 
+• Why did the authors use this metric and is it the right one for this problem? 
+• Is the gap between your number and the paper's larger than the variation across random 
+seeds?
+
+
+Marking 
+• How much of the results have been reproduced.  
+• Understanding of the method, judged from Slide 2 and the questions. 
+• Diagnosis of mismatches and what you did about them. 
+• Novelty that is specific & testable.  
+• Keeping to time and presenting clearly. 
