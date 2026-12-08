@@ -248,7 +248,7 @@ def main():
     ap.add_argument("--compile", action="store_true")
     ap.add_argument("--gval", action="store_true")
     ap.add_argument("--variant", default="m0", choices=["m0", "2mod", "1mod", "cnn", "rnn", "lstm", "fnn", "2dsort"])
-    ap.add_argument("--cfg", default="m0", choices=["m0", "m1", "m2", "m3"])
+    ap.add_argument("--cfg", default="m0", choices=["m0", "m1", "m2", "m3", "1dlite", "1dk5"])
     a = ap.parse_args()
 
     a.tag = a.tag_prefix + ("smoke_" if a.limit else "") + ("amp_" if a.amp else "") + ("gval_" if a.gval else "") \

@@ -59,10 +59,15 @@ class ResBranch(nn.Module):
 # Supp. Table 4, model M0
 F2D = (16, 16, 32, 32, 32, 32, 64, 64)
 F1D = (16, 16, 32, 32, 64, 64, 128, 128)
-CFGS = {"m0": (F2D, F1D),                                  # Supp. Table 4 (m1-m3 are symmetric 2D/1D)
-        "m1": ((8, 8, 16, 16, 16, 16, 32, 32),) * 2,
-        "m2": ((8, 8, 16, 16, 32, 32, 64, 64),) * 2,
-        "m3": ((16, 16, 32, 32, 64, 64, 128, 128),) * 2}
+CFGS = {
+    "m0":     (F2D, F1D),                                  # Supp. Table 4 (m1-m3 are symmetric 2D/1D)
+    "1dlite": (F2D, (16, 16, 32, 32, 32, 32, 64, 64)),     # [ABLATION] 1D widths capped at 64, k=30
+    "1dk5":   (F2D, F1D),                                  # [ABLATION] 1D kernel 30 -> 5, widths as M0
+    "m1":     ((8, 8, 16, 16, 16, 16, 32, 32),) * 2,
+    "m2":     ((8, 8, 16, 16, 32, 32, 64, 64),) * 2,
+    "m3":     ((16, 16, 32, 32, 64, 64, 128, 128),) * 2,
+}
+K1D = {"1dk5": 5}   # per-cfg 1D kernel; default 30
 
 
 class SeqRec(nn.Module):
@@ -77,13 +82,13 @@ class SeqRec(nn.Module):
         return self.fc(self.r(x.transpose(1, 2))[0][:, -1])
 
 
-def seq_branch(kind, sc, f1d=F1D):
+def seq_branch(kind, sc, f1d=F1D, k=30):
     if kind in ("rnn", "lstm"):
         return SeqRec(kind)
     if kind == "fnn":                                   # [ASSUMPTION] 302->128->64->64
         return nn.Sequential(nn.Flatten(), nn.Linear(302, 128), nn.ReLU(), nn.Linear(128, 64),
                              nn.ReLU(), nn.Linear(64, 64), nn.ReLU())
-    return ResBranch(1, 2, f1d, k=30, shortcut=sc)
+    return ResBranch(1, 2, f1d, k=k, shortcut=sc)
 
 
 VARIANTS = ("m0", "2mod", "1mod", "cnn", "rnn", "lstm", "fnn", "2dsort")
@@ -103,7 +108,7 @@ class MultiModalSOH(nn.Module):
         if self.use2d:
             self.b2d = ResBranch(2, 1, f2d, k=5, shortcut=sc)
         if self.use1d:
-            self.b1d = seq_branch(variant, sc, f1d)
+            self.b1d = seq_branch(variant, sc, f1d, K1D.get(cfg, 30))
         self.bpt = nn.Sequential(nn.Linear(n_points, 64), nn.ReLU(), nn.Linear(64, 64), nn.ReLU())
         self.head = nn.Sequential(nn.Linear(64 * (1 + self.use2d + self.use1d), 64), nn.ReLU(), nn.Linear(64, 1))
 
@@ -123,5 +128,3 @@ if __name__ == "__main__":
         m = MultiModalSOH(variant=v).eval()
         out = m(torch.randn(2, 1, 96, 96), torch.randn(2, 2, 151), torch.randn(2, 15))
         print(f"{v:5s} params {sum(p.numel() for p in m.parameters()) / 1e6:.2f} M | out {tuple(out.shape)}")
-
-
