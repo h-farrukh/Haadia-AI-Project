@@ -27,6 +27,7 @@ Processed/*
 !Processed/**/*.jsonl
 !Processed/**/*.txt
 !Processed/**/*.log
+!Processed/**/*.csv
 
 # Images everywhere
 !**/*.png
