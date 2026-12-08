@@ -1,0 +1,15 @@
+{"model": "rfr", "protocol": "B", "seed": 0, "seconds": 19, "mape": 2.1374296857987476, "rmse": 2.4124290362031973, "maxerr": 45.69778297270417, "mape_low": 4.565071394130049, "n_test": 9906.0}
+{"model": "svr", "protocol": "B", "seed": 0, "seconds": 366, "mape": 2.0418616994862675, "rmse": 2.282543035793141, "maxerr": 59.95973888408156, "mape_low": 4.005709756886063, "n_test": 9906.0}
+{"model": "gpr", "protocol": "B", "seed": 0, "seconds": 61, "mape": 4.759440146822525, "rmse": 4.957280139728938, "maxerr": 58.88057037129811, "mape_low": 10.767754220980425, "n_test": 9906.0}
+{"model": "rfr", "protocol": "B", "seed": 1, "seconds": 19, "mape": 2.0319866032843397, "rmse": 2.2235853018824105, "maxerr": 14.967004267258362, "mape_low": 3.830291581948772, "n_test": 8625.0}
+{"model": "svr", "protocol": "B", "seed": 1, "seconds": 404, "mape": 1.949084122747869, "rmse": 2.1304375748856064, "maxerr": 16.857817781172017, "mape_low": 3.1818528049866077, "n_test": 8625.0}
+{"model": "gpr", "protocol": "B", "seed": 1, "seconds": 73, "mape": 3.70440144357021, "rmse": 3.8264581797173105, "maxerr": 18.816945069201925, "mape_low": 7.77443685501384, "n_test": 8625.0}
+{"model": "rfr", "protocol": "B", "seed": 2, "seconds": 19, "mape": 1.8973574708611525, "rmse": 2.0501475185858373, "maxerr": 21.673300019381355, "mape_low": 2.9083298185399626, "n_test": 8132.0}
+{"model": "svr", "protocol": "B", "seed": 2, "seconds": 500, "mape": 1.8752262784405038, "rmse": 2.0683636126367158, "maxerr": 22.718167363146975, "mape_low": 2.5964663086639064, "n_test": 8132.0}
+{"model": "gpr", "protocol": "B", "seed": 2, "seconds": 64, "mape": 3.7795666894627575, "rmse": 3.7362928215027464, "maxerr": 15.932566347092855, "mape_low": 7.754466239612001, "n_test": 8132.0}
+{"model": "rfr", "protocol": "B", "seed": 3, "seconds": 18, "mape": 2.3167516659357656, "rmse": 2.708490580497227, "maxerr": 50.539115267676415, "mape_low": 5.326130971291122, "n_test": 10380.0}
+{"model": "svr", "protocol": "B", "seed": 3, "seconds": 359, "mape": 2.2302769199298402, "rmse": 2.3844405742411205, "maxerr": 55.91704414402611, "mape_low": 3.980701173129657, "n_test": 10380.0}
+{"model": "gpr", "protocol": "B", "seed": 3, "seconds": 70, "mape": 4.313901835220976, "rmse": 4.437757382679416, "maxerr": 59.22794677725898, "mape_low": 10.634674239994162, "n_test": 10380.0}
+{"model": "rfr", "protocol": "B", "seed": 4, "seconds": 18, "mape": 1.9834204370559965, "rmse": 2.1433155936008275, "maxerr": 21.47731740762634, "mape_low": 3.327093602014114, "n_test": 9787.0}
+{"model": "svr", "protocol": "B", "seed": 4, "seconds": 421, "mape": 1.918007064224952, "rmse": 2.1241600564245977, "maxerr": 68.18013885230746, "mape_low": 2.9754384855345726, "n_test": 9787.0}
+{"model": "gpr", "protocol": "B", "seed": 4, "seconds": 70, "mape": 3.786783525328546, "rmse": 3.685479811210142, "maxerr": 18.46775417226171, "mape_low": 8.35867423276951, "n_test": 9787.0}

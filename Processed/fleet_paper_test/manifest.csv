@@ -1,0 +1,2 @@
+vin,status,size_mb,rows,dup_or_nan_rows,cand_rows,segments,samples,outliers,seconds,skip,error
+vin1,ok,2820.121107,3810614,85892,377562,16,15,6,29.6,"{""wakeups"": 1202, ""soc_gt_60"": 868, ""frame_gaps"": 187, ""invalid_frames"": 1, ""over_24h"": 130, ""hi_starts_above_window"": 1}",

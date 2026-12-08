@@ -23,6 +23,7 @@ Scripts/*
 # Processed directory
 !Processed/
 Processed/*
+!Processed/**/
 !Processed/**/*.json
 !Processed/**/*.jsonl
 !Processed/**/*.txt

@@ -1,0 +1,1 @@
+{"cfg": "m0", "protocol": "A", "lr": "warmup", "seed": 0, "bs": 64, "epochs": 30, "seconds": 634, "test_mse": 0.00045091990614309907, "model": "nov_minmax", "mape": 1.971581220626831, "rmse": 2.1234874725341797, "maxerr": 13.292318344116211, "mape_low": 2.3460452556610107, "n_test": 9647.0}
