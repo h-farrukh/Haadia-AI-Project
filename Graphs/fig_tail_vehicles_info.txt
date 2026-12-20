@@ -1,0 +1,19 @@
+glob: C:\Haadia AI Project\Processed\fleet\preds_B_warmup_s*.npz
+files: ['preds_B_warmup_s0.npz', 'preds_B_warmup_s1.npz', 'preds_B_warmup_s2.npz', 'preds_B_warmup_s3.npz', 'preds_B_warmup_s4.npz']
+seeds used: [0, 1, 2, 3, 4]
+tail threshold: soh<0.7, k=8, vehicles with n>=20 ranked by share below threshold
+vehicles plotted: ['vin272', 'vin120', 'vin139', 'vin269', 'vin65', 'vin52', 'vin10', 'vin100', 'vin74', 'vin143']
+
+vehicle  n_labels  seeds_in_test  has_pred  share<thr
+vin272        207          2 True      0.618
+vin120        243          1 True      0.029
+vin139        311          1 True      0.006
+vin269        230          2 True      0.004
+vin65         724          0 False     0.003
+vin52         687          2 True      0.001
+vin10         140          1 True      0.000
+vin100         65          0 False     0.000
+vin74          61          2 True      0.000
+vin143        527          0 False     0.000
+
+fleet: 296 vehicles; seeds-in-test distribution: {0: 99, 1: 114, 2: 63, 3: 20}

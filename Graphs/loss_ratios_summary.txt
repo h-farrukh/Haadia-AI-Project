@@ -1,0 +1,14 @@
+prefix=cap_amp_gval_ proto=B mode=warmup seeds=[0, 1, 2]
+
+M0: n=3 seeds [0, 1, 2]
+  final-epoch test/train: 25.6 to 31.3  (mean 27.7)
+  best-val-checkpoint test / final train: 21.4 to 31.3
+  best-val epoch: [15, 15, 15]
+M0 + sorted 2D map: n=3 seeds [0, 1, 2]
+  final-epoch test/train: 6.6 to 12.7  (mean 9.4)
+  best-val-checkpoint test / final train: 6.3 to 10.9
+  best-val epoch: [40, 55, 25]
+2-modal: n=3 seeds [0, 1, 2]
+  final-epoch test/train: 1.9 to 2.4  (mean 2.2)
+  best-val-checkpoint test / final train: 1.9 to 2.2
+  best-val epoch: [55, 35, 35]
